@@ -1,0 +1,1 @@
+Welcome to js-standards vocab.
