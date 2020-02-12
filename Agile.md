@@ -1,1 +1,13 @@
-Welcome to the vocabulary-docs wiki!
+
+
+Agile
+
+Sprint
+
+Agile Manifesto
+
+Regression Bug 
+
+Bug 
+
+
